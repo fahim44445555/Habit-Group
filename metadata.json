@@ -1,0 +1,8 @@
+{
+  "name": "Habit Circle",
+  "description": "A collaborative habit tracking client-side application featuring persistent daily habits, real-time group chat, active streak visualizers, leaderboards, and a Jetpack Compose / Kotlin Android code viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
